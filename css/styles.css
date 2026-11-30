@@ -8,7 +8,7 @@
 #purecontenteditor p.information, #purecontenteditor p.warning {margin: 10px 0; padding-left: 19px;}
 #purecontenteditor p.information {background: url(/sitetech/purecontenteditor/images/information.png) no-repeat top left; }
 #purecontenteditor p.warning {color: red; background: url(/sitetech/purecontenteditor/images/alert.gif) no-repeat top left; }
-#purecontenteditor #administration {border: 1px solid #ccc; padding: 10px; margin-bottom: 15px;}
+#purecontenteditor #administration {border: 1px solid #ccc; padding: 10px; margin-bottom: 15px; overflow: visible;}
 #purecontenteditor #administration p em {font-style: normal;}
 #purecontenteditor #administration ul, #purecontenteditor #administration p {margin: 0; padding: 0;}
 #purecontenteditor #administration ul li {list-style-type: none; line-height: 1.6em; text-align: left;}
@@ -21,7 +21,7 @@
 #container {position: relative;}
 #purecontenteditor ul#administrationtypes {position: relative;}
 #purecontenteditor ul#administrationtypes {margin-top: 5px;}
-#purecontenteditor #administration ul li ul {position: absolute; left: 8em; width: auto; display: inline;}
+#purecontenteditor #administration ul li ul {position: absolute; left: 8em; width: auto; display: inline; white-space: nowrap;}
 #purecontenteditor .ultimateform table {width: 99%;}
 #purecontenteditor table.archive .compare {padding-left: 50px;}
 #purecontenteditor table.archive .to {width: 50px;}
